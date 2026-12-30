@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou o Samuel Fernandes
+Me chamo Samuel, 
 
 Sou apaixonado por tecnologia, dados e inteligência artificial.  
 Atualmente estudo **Sistemas de Informação** e sigo uma jornada autodidata com foco em **Machine Learning** e **IA aplicada**.
